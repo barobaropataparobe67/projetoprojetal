@@ -1,0 +1,3 @@
+0 pardal
+1 pombo
+2 cavalo
